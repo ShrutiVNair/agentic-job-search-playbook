@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.DS_Store
+.env*
+# keep your real playbook, log and evidence table out of the repo
+private/
