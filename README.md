@@ -92,3 +92,7 @@ To use the playbook: copy `templates/apply-playbook.template.md` to `private/app
 ## License
 
 MIT (code and templates). See `LICENSE`.
+
+---
+
+By [Shruti Vinod Nair](https://github.com/ShrutiVNair) · Portfolio: [shrutivnair.vercel.app](https://shrutivnair.vercel.app) · [LinkedIn](https://www.linkedin.com/in/shrutivnair/)
